@@ -1,0 +1,1138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Inter;
+}
+@font-face {
+  font-family: "Inter";
+  src: url(../fonts/Inter-Regular.woff2) format("woff2"),
+    url(../fonts/Inter-Regular.woff) format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url(../fonts/Inter-Italic.woff2) format("woff2"),
+    url(../fonts/Inter-Italic.woff) format("woff");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+ul,
+li,
+a {
+  list-style: none;
+  text-decoration: none;
+}
+.subheading {
+  font-family: Inter;
+  font-size: 24px;
+  font-weight: 600;
+}
+.wrapper {
+  width: 90%;
+  margin: 0 auto;
+}
+header {
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+header div.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+header div.header div.left {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+}
+header div.header div.left a img {
+  display: block;
+}
+header div.header div.left h2 {
+  font-size: 16px;
+  width: 500;
+  color: #334155;
+}
+header div.header div.right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+header div.header div.right a img {
+  display: block;
+}
+header div.header div.right h6 {
+  background: #334155;
+  color: #fff;
+  padding: 10px;
+  width: 30px;
+  border-radius: 20px;
+}
+#user {
+  background: #f8fafc;
+  padding: 50px 0;
+}
+#user div.ronal {
+  display: flex;
+  position: relative;
+}
+#user div.ronal div.user div.bread {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+#user div.ronal div.user div.bread span {
+  color: #2563eb;
+}
+
+#user div.ronal div.user div.bread a {
+  color: #334155;
+  text-decoration: none;
+}
+#user div.ronal div.user div.bread span.separator {
+  margin: 0 10px;
+  color: #666;
+}
+
+#user div.ronal div.user div.course h1 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+#user div.ronal div.user div.course p {
+  font-size: 16px;
+  color: #334155;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  width: 60%;
+}
+
+#user div.ronal div.user div.course div.stats {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+#user div.ronal div.user div.course div.stats div.rating {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+}
+
+#user div.ronal div.user div.course div.stats div.rating span.score {
+  font-size: 16px;
+  font-weight: 500;
+  margin-right: 5px;
+  color: #fec84b;
+}
+#user div.ronal div.user div.course div.stats div.rating div.stars img {
+  display: block;
+}
+
+#user div.ronal div.user div.course div.stats div.rating span.count {
+  color: #334155;
+  font-size: 14px;
+}
+
+#user div.ronal div.user div.course div.instructor {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#user div.ronal div.user div.course div.instructor div.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  margin-right: 12px;
+  overflow: hidden;
+}
+
+#user div.ronal div.user div.course div.instructor div.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#user div.ronal div.user div.course div.instructor div.info {
+  font-size: 14px;
+}
+
+#user div.ronal div.user div.course div.instructor div.info span {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+#user div.ronal div.user div.course div.instructor div.info a.button {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#user div.ronal div.user div.course div.languages {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+
+#user div.ronal div.user div.course div.languages span.globe {
+  margin-right: 8px;
+}
+#user div.ronal div.user div.course div.languages span {
+  color: #334155;
+}
+
+#user div.ronal div.card {
+  width: 100%;
+  max-width: 380px;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  position: absolute;
+  right: 0;
+}
+
+#user div.ronal div.card img.image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+#user div.ronal div.card div.product {
+  padding: 20px;
+}
+
+#user div.ronal div.card div.product div.price {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#user div.ronal div.card div.product div.price span.current {
+  font-size: 24px;
+  font-weight: 600;
+  margin-right: 10px;
+  color: #0f172a;
+}
+
+#user div.ronal div.card div.product div.price span.original {
+  font-size: 16px;
+  color: #94a3b8;
+  text-decoration: line-through;
+  margin-right: 10px;
+}
+
+#user div.ronal div.card div.product div.price span.discount {
+  font-size: 16px;
+  color: #00c853;
+  font-weight: 500;
+}
+
+#user div.ronal div.card div.button {
+  padding: 0 20px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+#user div.ronal div.card div.button button.primary {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 10px;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  text-decoration: none;
+}
+
+#user div.ronal div.card div.button button.primary {
+  background-color: #0f172a;
+  color: white;
+  border: none;
+  border: 1px solid #0f172a;
+}
+
+.btn-primary:hover {
+  background-color: #1e293b;
+}
+
+#user div.ronal div.card div.button button.secondary {
+  background-color: white;
+  color: #0f172a;
+  border: 1px solid #020617;
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 10px;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  text-decoration: none;
+}
+#user div.ronal div.card div.share {
+  padding: 20px;
+}
+
+#user div.ronal div.card div.share h4 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+#user div.ronal div.card div.share div.icon img {
+  display: block;
+}
+#courseMenu div.list {
+  padding: 50px 0;
+}
+#courseMenu div.list ul {
+  display: flex;
+  gap: 30px;
+  width: 200px;
+  list-style-type: none;
+}
+#courseMenu div.list ul li {
+  font-size: 14px;
+  font-weight: 400;
+  color: #0f172a;
+  padding: 20px;
+  margin: 5px 0;
+  cursor: pointer;
+  border: 1px solid #eff6ff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+#courseMenu div.list ul#menulist li.selected {
+  background: #eff6ff;
+  color: #000;
+}
+#courseMenu div.list hr {
+  width: 60%;
+  margin: 30px 0;
+  border: 1px solid #e2e8f0;
+}
+
+#courseMenu h1 {
+  color: #0f172a;
+  font-size: 20px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+#courseMenu p {
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #334155;
+  width: 70%;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 30px 0;
+}
+
+#courseMenu h3 {
+  color: #2563eb;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  text-decoration: none;
+}
+
+#courseMenu h4 {
+  color: #334155;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-weight: 400;
+}
+#courseMenu div.richard {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+#courseMenu div.richard div.profile img {
+  display: block;
+}
+
+#courseMenu div.richard div.item {
+  margin-bottom: 10px;
+  flex-direction: column;
+  display: flex;
+  gap: 10px;
+}
+
+#courseMenu div.richard div.item span.stat {
+  align-items: center;
+  display: flex;
+  font-size: 14px;
+  font-weight: 400;
+  color: #0f172a;
+}
+
+#courseMenu p {
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #334155;
+}
+
+#courseMenu div.container {
+  max-width: 825px;
+  padding-bottom: 30px;
+}
+
+#courseMenu div.container h1 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+#courseMenu div.container div.syllabus {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+#courseMenu div.container div.syllabus div.sylla {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+#courseMenu div.container div.syllabus div.sylla div.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 35px;
+  cursor: pointer;
+  position: relative;
+}
+
+#courseMenu div.container div.syllabus div.sylla div.header div.sytle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+}
+
+#courseMenu
+  div.container
+  div.syllabus
+  div.sylla
+  div.header
+  div.sytle
+  div.chevron {
+  margin-right: 16px;
+  transition: transform 0.3s ease;
+}
+#courseMenu div.container div.syllabus div.sylla div.header div.sytle h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+#courseMenu div.container div.syllabus div.sylla div.header div.meta {
+  display: flex;
+  align-items: center;
+  color: #666;
+  font-size: 14px;
+}
+
+#courseMenu div.container div.syllabus div.sylla div.header div.meta span {
+  margin-right: 16px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #334155;
+}
+#review div.learner {
+  max-width: 1200px;
+  display: flex;
+  gap: 70px;
+}
+
+#review div.learner h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1c1d1f;
+  width: 128%;
+}
+
+#review div.learner div.rate div.overall {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  width: 117%;
+}
+#review div.learner div.rate div.overall span.star img {
+  display: block;
+}
+#review div.learner div.rate div.overall span.rating {
+  font-size: 20px;
+  font-weight: 600;
+  margin-right: 12px;
+  color: #0f172a;
+}
+
+#review div.learner div.rate div.overall span.reviews {
+  color: #334155;
+  margin-left: 5px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+#review div.learner div.rate div.bars {
+  margin-bottom: 30px;
+}
+
+#review div.learner div.rate div.bars div.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+#review div.learner div.rate div.bars div.row div.stars span.star img {
+  display: block;
+}
+
+#review div.learner div.rate div.bars div.row span.percentage {
+  font-size: 14px;
+  font-weight: 400;
+  margin-left: 15px;
+  color: #334155;
+}
+#review div.learner div.mark {
+  flex-direction: column;
+  display: flex;
+  padding: 60px;
+}
+#review div.learner div.mark div.review-card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  background-origin: padding-box;
+  border: 1px solid #E2E8F0;
+}
+
+#review div.learner div.mark div.review-card div.review-header {
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+#review div.learner div.mark div.review-card div.review-header div.reviewer {
+  display: flex;
+  justify-content: space-between;
+}
+
+#review div.learner div.mark div.review-card div.review-header div.reviewer div.avatar {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 86%;
+}
+
+#review div.learner div.mark div.review-card div.review-header div.reviewer div.avatar img {
+  display: block;
+}
+
+#review div.learner div.mark div.review-card div.review-header div.reviewer div.avatar h3 {
+  font-weight: 600;
+  font-size: 18px;
+  color: #0f172a;
+}
+#review div.learner div.mark div.review-card div.review-header div.reviewer div.review-content {
+  line-height: 1.6;
+}
+#review div.learner div.mark div.review-card div.review-header div.reviewer div.review-content div.review-rating {
+  display: flex;
+  align-items: center;
+}
+#review div.learner div.mark div.review-card div.review-header div.reviewer div.review-content div.review-rating span.rate img{
+  display: block;
+}
+#review div.learner div.mark div.review-card div.review-header div.reviewer div.review-content div.review-rating span{
+  font-size: 18px;
+  font-weight: 600;
+  color: #0F172A;
+}
+#review div.learner div.mark div.review-card div.review-header div.reviewer div.review-content div.review-rating span.review-date{
+  font-size: 14px;
+  font-weight: 400;
+  color: #334155;
+  margin: 20px;
+}
+#review div.learner div.mark div.review-card div.review-header div.reviewer div.review-content p{
+  font-size: 16px;
+  font-weight: 400;
+  color: #334155;
+  width: 100%;
+}
+#review div.learner div.mark div.button-container {
+  margin-top: 20px;
+}
+
+#review div.learner div.mark div.button-container a.button {
+  background-color: transparent;
+  border: 1px solid #0F172A;
+  color: #0F172A;
+  padding: 15px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+#customer {
+  margin-top: 90px;
+  background: #f8fafc;
+  padding: 30px 0;
+}
+#customer div.customer div.cust{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#customer div.customer div.cust h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #000000;
+  width: 25%;
+}
+#customer div.customer div.cust div{
+  display: flex;
+  gap: 20px;
+}
+#customer div.customer div.cust div img{
+  width: 100%;
+  display: block;
+}
+.carousel-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  display: flex;
+  min-width: 100%;
+  box-sizing: border-box;
+  justify-content: space-between;
+}
+
+.card3 {
+  margin-top: 30px;
+  background: white;
+  padding: 20px;
+  width: 32%;
+}
+.card3 p{
+  font-size: 16px;
+  font-weight: 400;
+  color: #000000;
+  width: 94%;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.author .img img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.author .info {
+  margin-left: 10px;
+}
+.author .info h3{
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000;
+}
+.author .info h4{
+  font-size: 14px;
+  font-weight: 400;
+  color:#334155;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.button img {
+  width: 30px;
+  height: 30px;
+}
+#guide {
+  margin-top: 90px;
+  padding-bottom: 90px;
+}
+#guide div.guide .beginner {
+  margin: auto;
+  padding-top: 20px;
+}
+#guide div.guide .beginner div.top h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #0F172A;
+}
+#guide div.guide .beginner div.course {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+#guide div.guide .beginner div.course a.button {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+#guide div.guide .beginner div.course div.card div.star small {
+  font-size: 12px;
+  color: #000;
+}
+#guide div.guide .beginner div.course div.card {
+  background: white;
+  width: 23%;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 13px;
+}
+#guide div.guide .beginner div.course div.card h3 {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #000;
+}
+#guide div.guide .beginner div.course div.card .image {
+  width: 100%;
+  border-radius: 8px;
+}
+#guide div.guide .beginner div.course div.card h3 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+#guide div.guide .beginner div.course div.card p {
+  font-size: 14px;
+  color: #334155;
+  margin-top: 10px;
+}
+#guide div.guide .beginner div.course div.card div.star {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+#guide div.guide .beginner div.course div.card div.star img {
+  display: block;
+}
+#guide div.guide .beginner div.course div.card div.star small {
+  font-size: 12px;
+}
+#guide div.guide .beginner div.course div.card p.total {
+  font-size: 14px;
+  width: 100%;
+  color: #334155;
+}
+#guide div.guide .beginner div.course div.card p.price {
+  font-weight: 600;
+  font-size: 20px;
+  margin-top: 10px;
+  color: #0f172a;
+}
+footer {
+  background-color: #2c2f33;
+  color: white;
+  padding: 40px;
+}
+footer div.content {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+footer div.content div.logosection {
+  flex: 1;
+}
+footer div.content div.logosection p {
+  font-size: 14px;
+  font-weight: 400;
+  color: #cbd5e1;
+  width: 81%;
+  line-height: 1.5;
+  margin-top: 12px;
+}
+footer div.content div.logosection div.logo img {
+  display: block;
+}
+footer div.content div.links {
+  display: flex;
+  justify-content: space-between;
+}
+footer div.content div.links div.column {
+  margin-left: 65px;
+}
+footer div.content div.links div.column h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+footer div.content div.links div.column ul {
+  list-style: none;
+}
+footer div.content div.links div.column ul li {
+  margin: 5px 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #cbd5e1;
+  margin-top: 12px;
+}
+footer div.content div.links div.column p {
+  font-size: 14px;
+  font-weight: 500;
+  color: #cbd5e1;
+  margin-top: 12px;
+}
+footer div.content div.links div.column div.icons {
+  margin-top: 15px;
+}
+footer div.content div.links div.column div.icons img {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+  background: #fff;
+  padding: 7px;
+  border-radius: 20px;
+}
+@media (max-width:1280px){
+  #guide div.guide .beginner div.course {
+    gap: 20px;
+  }
+}
+@media (max-width:1237px){
+  #user div.ronal div.card {
+    display: none;
+  }
+}
+@media (max-width:1206px){
+  #review div.learner div.mark div.review-card div.review-header div.reviewer {
+    flex-direction: column;
+  }
+}
+@media (max-width:1080px){
+  footer div.content {
+    flex-direction: column;
+    gap: 30px;
+  }
+  footer div.content div.links div.column {
+    margin-left: 0;
+  }
+}
+@media (max-width:980px){
+  #customer div.customer div.cust h2 {
+    width: 45%;
+  }
+}
+@media (max-width:951px){
+  #customer div.customer div.cust h2 {
+    width: 46%;
+  }
+}
+@media (max-width:930px){
+  #customer div.customer div.cust h2 {
+    width: 47%;
+  }
+}
+@media (max-width:910px){
+  #customer div.customer div.cust h2 {
+    width: 48%;
+  }
+}
+@media (max-width:891px){
+  #customer div.customer div.cust h2 {
+    width: 49%;
+  }
+}
+@media (max-width:873px){
+  #customer div.customer div.cust h2 {
+    width: 50%;
+  }
+}
+@media (max-width:855px){
+  #customer div.customer div.cust h2 {
+    width: 51%;
+  }
+}
+@media (max-width:839px){
+  #customer div.customer div.cust h2 {
+    width: 52%;
+  }
+}
+@media (max-width:822px){
+  #customer div.customer div.cust h2 {
+    width: 53%;
+  }
+}
+@media (max-width: 820px) {
+  .wrapper {
+    width: 90%;
+  }
+
+  #user div.ronal {
+    flex-direction: column;
+  }
+
+  #user div.ronal div.card {
+    position: static;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 30px;
+  }
+
+  #user div.ronal div.user div.course p {
+    width: 100%;
+  }
+
+  #courseMenu p {
+    width: 100%;
+  }
+
+  #review div.learner {
+    flex-direction: column;
+    gap: 30px;
+  }
+  #review div.learner div.rate{
+    margin: auto;
+  }
+  #review div.learner div.rate div.overall,
+  #review div.learner h2 {
+    width: 100%;
+  }
+
+  #review div.learner div.mark {
+    padding: 30px 0;
+  }
+
+  #customer div.customer div.cust h2 {
+    width: 100%;
+  }
+  .slide {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card3 {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+  #guide div.guide .beginner div.course {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  #guide div.guide .beginner div.course div.card h3 {
+    font-size: 16px;
+  }
+
+  #guide div.guide .beginner div.course div.card p,
+  #guide div.guide .beginner div.course div.card p.total {
+    font-size: 13px;
+  }
+
+  #guide div.guide .beginner div.course div.card p.price {
+    font-size: 18px;
+  }
+
+  #guide div.guide .beginner div.course div.card div.star {
+    gap: 5px;
+  }
+
+  #guide {
+    padding: 40px 20px;
+  }
+}
+@media screen and (max-width: 720px) {
+  #guide div.guide .beginner div.course {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  #guide div.guide .beginner div.course div.card,
+  #guide div.guide .beginner div.course a.button {
+    width: 48%;
+    
+  }
+
+  #guide {
+    margin-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  #guide div.guide .beginner {
+    padding: 0 15px;
+  }
+
+  #guide div.guide .beginner div.course div.card h3 {
+    font-size: 16px;
+  }
+
+  #guide div.guide .beginner div.course div.card p {
+    font-size: 13px;
+  }
+
+  #guide div.guide .beginner div.course div.card p.price {
+    font-size: 18px;
+  }
+
+  #guide div.guide .beginner div.course div.card div.star small {
+    font-size: 11px;
+  }
+}
+@media screen and (max-width: 628px) {
+  #guide div.guide .beginner div.course {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  #guide div.guide .beginner div.course div.card,
+  #guide div.guide .beginner div.course a.button {
+    width: 47%;
+    
+  }
+
+  #guide {
+    margin-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  #guide div.guide .beginner {
+    padding: 0 15px;
+  }
+
+  #guide div.guide .beginner div.course div.card h3 {
+    font-size: 16px;
+  }
+
+  #guide div.guide .beginner div.course div.card p {
+    font-size: 13px;
+  }
+
+  #guide div.guide .beginner div.course div.card p.price {
+    font-size: 18px;
+  }
+
+  #guide div.guide .beginner div.course div.card div.star small {
+    font-size: 11px;
+  }
+}
+@media screen and (max-width: 600px) {
+  footer div.content div.links {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+@media screen and (max-width: 583px) {
+  #courseMenu div.container div.syllabus div.sylla div.header {
+    flex-direction: column;
+  }
+}
+@media screen and (max-width: 566px) {
+  #user div.ronal div.user div.course div.stats div.rating {
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width: 560px) {
+  #guide div.guide .beginner div.course {
+    flex-direction: column;
+  }
+  #guide div.guide .beginner div.course div.card {
+    width: 100%;
+  }
+  #courseMenu div.list {
+    padding: 30px 10px;
+  }
+
+  #courseMenu div.list ul {
+    flex-direction: column; 
+    width: 100%; 
+    gap: 15px; 
+    padding: 0;
+  }
+
+  #courseMenu div.list ul li {
+    font-size: 13px;
+    padding: 15px;
+    margin: 0;
+    text-align: center;
+  }
+}
+@media screen and (max-width: 523px) {
+  #customer div.customer div.cust {
+    flex-wrap: wrap;
+  }
+  #customer div.customer div.cust h2 {
+    text-align: center;
+  }
+  #customer div.customer div.cust div {
+    margin: auto;
+  }
+}
+@media screen and (max-width: 509px) {
+  #user div.ronal div.user div.bread {
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width: 480px) {
+  #courseMenu div.container div.syllabus div.sylla div.header {
+    gap: 10px;
+  }
+}
+@media screen and (max-width: 320px) {
+  header div.header div.right img {
+    width: 12%;
+  }
+  header div.header div.right h6 {
+    padding: 7px;
+    width: 16%;
+  }
+}
